@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 18:07",
+ "generated_at": "2026-12-14 18:54",
  "description": "由 scripts/update_data.py 自動抓取之官方來源資訊,全部內容版權屬原本機構。",
  "sources": [
   {
@@ -9,8 +9,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
    "status": "ok",
-   "count": 8,
-   "fetched": "2026-12-13 18:07"
+   "count": 10,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "news_top",
@@ -19,8 +19,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
    "status": "ok",
-   "count": 1,
-   "fetched": "2026-12-13 18:07"
+   "count": 0,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "news_law",
@@ -30,7 +30,7 @@
    "url": "https://www.news.gov.hk/tc/categories/law_order/html/articlelist.rss.xml",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "news_admin",
@@ -40,7 +40,7 @@
    "url": "https://www.news.gov.hk/tc/categories/admin/html/articlelist.rss.xml",
    "status": "ok",
    "count": 0,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "rthk_local",
@@ -49,8 +49,8 @@
    "method": "RSS 訂閱",
    "url": "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
    "status": "ok",
-   "count": 5,
-   "fetched": "2026-12-13 18:07"
+   "count": 3,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "rthk_intl",
@@ -59,8 +59,8 @@
    "method": "RSS 訂閱",
    "url": "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
    "status": "ok",
-   "count": 6,
-   "fetched": "2026-12-13 18:07"
+   "count": 5,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "stheadline",
@@ -69,8 +69,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.stheadline.com/rss",
    "status": "ok",
-   "count": 7,
-   "fetched": "2026-12-13 18:07"
+   "count": 12,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "oncc",
@@ -79,8 +79,8 @@
    "method": "網頁抓取",
    "url": "https://hk.on.cc/hk/bkn/cnt/news/{ym}/index.html",
    "status": "ok",
-   "count": 5,
-   "fetched": "2026-12-13 18:07"
+   "count": 9,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "news_ticker",
@@ -89,8 +89,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.news.gov.hk/tc/common/html/ticker.rss.xml",
    "status": "ok",
-   "count": 0,
-   "fetched": "2026-12-13 18:07"
+   "count": 1,
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "mem_cn",
@@ -100,7 +100,7 @@
    "url": "https://www.mem.gov.cn/xw/bndt/",
    "status": "ok",
    "count": 20,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "yt_alert",
@@ -110,7 +110,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLER7fEcUu9f7Vg8z4zUYZiEZWBC9rA4Fc",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "hko_warn",
@@ -120,7 +120,7 @@
    "url": "https://rss.weather.gov.hk/rss/WeatherWarningSummaryv2_uc.xml",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "osha",
@@ -130,7 +130,7 @@
    "url": "https://www.osha.gov/news/newsreleases.xml",
    "status": "ok",
    "count": 5,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "osha_qt",
@@ -140,7 +140,7 @@
    "url": "https://www.osha.gov/sites/default/files/quicktakes.xml",
    "status": "ok",
    "count": 8,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "hse",
@@ -150,7 +150,7 @@
    "url": "https://press.hse.gov.uk/feed/",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "shmag",
@@ -160,7 +160,7 @@
    "url": "https://www.safetyandhealthmagazine.com/rss",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   },
   {
    "id": "ohsonline",
@@ -170,7 +170,7 @@
    "url": "https://ohsonline.com/articles/list/news.aspx",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-13 18:07"
+   "fetched": "2026-12-14 18:54"
   }
  ],
  "legal_watch": [
@@ -180,8 +180,8 @@
    "url": "https://www.labour.gov.hk/tc/news/Amendment_Ordinance.htm",
    "hash": "7e51e22617c8fb44",
    "changed": false,
-   "last_checked": "2026-12-13 18:07",
-   "first_seen": "2026-12-13 18:07"
+   "last_checked": "2026-12-14 18:54",
+   "first_seen": "2026-12-14 18:54"
   },
   {
    "id": "ld_legis",
@@ -189,50 +189,401 @@
    "url": "https://www.labour.gov.hk/tc/legislat/contentB3.htm",
    "hash": "48dad30722ce2030",
    "changed": false,
-   "last_checked": "2026-12-13 18:07",
-   "first_seen": "2026-12-13 18:07"
+   "last_checked": "2026-12-14 18:54",
+   "first_seen": "2026-12-14 18:54"
   }
  ],
- "count": 98,
+ "count": 106,
  "items": [
   {
-   "id": "3a2242cf66ac",
-   "title": "長沙灣道奪命工傷｜家屬認屍哭斷腸 死者兒子希望政府還父親一個公道",
-   "url": "https://www.stheadline.com/breaking-news/3647502/長沙灣道奪命工傷家屬認屍哭斷腸-死者兒子希望政府還父親一個公道",
+   "id": "e7c7677ecd98",
+   "title": "葵涌工廈爆炸｜食品工場兩女工重傷昏迷 其中一人僅入職一個月 全身88%皮膚燒傷",
+   "url": "https://www.stheadline.com/breaking-news/3647950/葵涌工廈爆炸食品工場兩女工重傷昏迷-其中一人僅入職一個月-全身88皮膚燒傷",
    "source_id": "stheadline",
    "source_label": "星島頭條",
    "region": "HK",
    "kind": "news",
-   "date": "2026-12-13 17:20",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道今日（13日）發生奪命工傷，一名58歲姓黃工人疑進入水缸工作期間暈倒，當場證實不治。據了解，姓王死者為家庭經濟支柱，兒子昨日（12日）來港探親，詎料到今日要到地盤認屍。他坦言，父親任地盤多年，有不少工友跟他「搵食」，他希望政府正確處理這件事，還一個公道。 據了解，死者與妻子育有多名子女，部分在內地生活。今午1時",
+   "date": "2026-12-14 18:39",
+   "fetched": "2026-12-14 18:54",
+   "summary": "葵涌新豐中心一間食品製作工場今日（14日）發生爆炸，導致3人受傷，其中兩名女子身體多處燒傷，陷入昏迷。工業傷亡權益會總幹事蕭倩文表示，涉事單位為凍肉食品加工工場，平日負責煮醬汁，工序不算繁複。 據她了解，事發時有3名工人在工作，其間負責煮醬汁的男師傅行一度離開，未幾發生爆炸，導致兩名女工遭殃。其中只在上址工作一個月的4",
    "category": "accident"
   },
   {
-   "id": "c7365df1fa42",
-   "title": "塞爾維亞炸藥廠大爆炸增至11死逾1600傷 兩中企逾20中國人受傷",
-   "url": "https://www.stheadline.com/realtime-world/3647267/塞爾維亞炸藥廠大爆炸增至11死逾1600傷-兩中企逾20中國人受傷",
+   "id": "e9f909fbd0cb",
+   "title": "蔡天鳳碎屍案︱涉助鄺港智潛逃 潘巧賢妨礙司法公正罪成 上訴遭駁回現申終極上訴",
+   "url": "https://www.stheadline.com/society/3647942/蔡天鳳碎屍案涉助鄺港智潛逃-潘巧賢妨礙司法公正罪成-上訴遭駁回現申終極上訴",
    "source_id": "stheadline",
    "source_label": "星島頭條",
    "region": "HK",
    "kind": "news",
-   "date": "2026-12-13 17:17",
-   "fetched": "2026-12-13 18:07",
-   "summary": "塞爾維亞首都貝爾格勒（Belgrade）郊區12日凌晨發生一宗極嚴重的軍工廠大爆炸，事故造成至少11人死亡、1642人受傷，逾20名中企的中國公民受傷，全部沒有性命危險，死者包括一名消防員。連環爆炸引起地震般的震動，位於薩瓦河畔的工廠區幾近夷平，僅剩冒著煙的建築殘骸。當局拒絕排除「蓄意破壞」的可能性。 相關新聞：塞爾維",
+   "date": "2026-12-14 18:28",
+   "fetched": "2026-12-14 18:54",
+   "summary": "名媛蔡天鳳（Abby Choi）遭前夫及前家翁等3人碎屍肢解，3人月初被裁定謀殺罪成，一同判處終身監禁。32歲無業女子潘巧賢案發後協助蔡天鳳前夫鄺港智租船潛逃，去年被裁定串謀妨害司法公正罪成，判囚6個月。潘巧賢不服定罪及判刑，向高等法院提出上訴，暫委法官張潔宜上月中駁回上訴，維持原判，下令潘巧賢即時服刑。根據網頁顯示，",
+   "category": "news"
+  },
+  {
+   "id": "6f760e731ac7",
+   "title": "甘比高EQ回應讓路李嘉欣：好小事！3子女讀弘立書院 假日帶隊派飯探劏房學珍惜",
+   "url": "https://www.stheadline.com/ohpama/3647905/甘比高EQ回應讓路李嘉欣好小事3子女讀弘立書院-假日帶隊派飯探劏房學珍惜",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 18:18",
+   "fetched": "2026-12-14 18:54",
+   "summary": "12月12日晚，霍啟山與俄蒙混血女星娜然在灣仔君悅酒店舉行婚禮，場外意外上演「世紀同框」。富商劉鑾雄（大劉）太太甘比（陳凱韻）正準備進場時，適逢李嘉欣與丈夫許晉亨下車步入大堂，現場工作人員隨即伸手攔截，甘比亦大方停步讓路。畫面在網上瘋傳，不少網民更替該名工作人員擔心「飯碗不保」。之後甘比為此事回應傳媒，得體對答獲網民一",
    "category": "accident"
   },
   {
-   "id": "95f65945b03d",
-   "title": "Azealia Banks辱罵梁傑財惹禍 再發文「丟進無主墳場」 紐約演出遭延期",
-   "url": "https://www.stheadline.com/film-drama/3647553/Azealia-Banks辱罵梁傑財惹禍-再發文丟進無主墳場-紐約演出遭延期",
+   "id": "4e04ba06c81b",
+   "title": "新豐中心火警三人傷 目擊者指爆炸威力大同層有牆倒塌",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881482-20261214.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 18:12",
+   "fetched": "2026-12-14 18:54",
+   "summary": "葵涌新豐中心下午有單位發生火警，至少三人受傷，其中兩人昏迷送往瑪嘉烈醫院，稍後轉送瑪麗醫院，另外一人清醒送往仁濟醫院。 火警下午大約三時許發生，初步調查懷疑是電磁爐爆炸引致。 在同層另一個單位工作鄭小姐說，這幢工廈多數單位都是處理食物，據她所知事發單位是煮食的工場，發時現場懷疑曾經發生爆炸，形容威力強大，她自己工作的單",
+   "category": "accident"
+  },
+  {
+   "id": "7e7b5a20cebd",
+   "title": "垃圾車倒車撞斃九旬婦 69歲司機認危駕引致他人死亡 還押12月底判刑",
+   "url": "https://www.stheadline.com/society/3647924/垃圾車倒車撞斃九旬婦-69歲司機認危駕引致他人死亡-還押12月底判刑",
    "source_id": "stheadline",
    "source_label": "星島頭條",
    "region": "HK",
    "kind": "news",
-   "date": "2026-12-13 17:03",
-   "fetched": "2026-12-13 18:07",
-   "summary": "美國饒舌歌手Azealia Banks日前在社交平台X發文，無憑無據地指稱遇襲身亡的華裔廚師梁傑財涉及吸毒、人口販賣、毒品走私及洗黑錢，惹來華人社群及各界強烈批評，但她至今未有收回言論。 現年42歲的梁傑財上月25日在紐約布魯克林地鐵站遭3名青少年襲擊，本月4日不治。現年35歲的Azealia自12月7日起接連發文，形",
+   "date": "2026-12-14 17:46",
+   "fetched": "2026-12-14 18:54",
+   "summary": "六旬垃圾車司機前年倒車進入學校收垃圾時，意外撞上過路的93歲老婦，路人叫喊「車到人喇」後才知悉老婦被輾過。司機今早在區域法院承認危險駕駛引致他人死亡罪，辯方求情指，本案是「無人想發生的悲劇」，被告駕駛多年一直保持良好的駕駛態度。暫委法官黃雅茵將案件押後至12月30日判刑，期間被告須還押候懲。 69歲被告何志強，被控於2",
    "category": "accident"
+  },
+  {
+   "id": "3ed68151552d",
+   "title": "男文員涉向區院呈交假文件 女事主供稱對方自稱律師 指「會搞掂你單案」",
+   "url": "https://www.stheadline.com/society/3647916/男文員涉向區院呈交假文件-女事主供稱對方自稱律師-指會搞掂你單案",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 17:37",
+   "fetched": "2026-12-14 18:54",
+   "summary": "41歲男文員涉向區域法院呈交假文件，訛稱一名女子會就案件親自行事。他否認兩項使用虛假文書罪，案件今於東區裁判法院開審。女事主供稱，她案發時遇上交通意外，經朋友介紹認識被告，當時被告自稱律師及替她處理索償。後來她因新冠肺炎須隔離，期間有人存檔文件到區院，先後指稱她擬親自行事及改聘另一律師行，惟文件簽名不屬於她；在她追問下",
+   "category": "accident"
+  },
+  {
+   "id": "c19b22c42b2e",
+   "title": "葵涌工廈爆炸｜現場相片曝光 走廊如廢墟假天花全冧 同層單位員工憶述：以為地震！",
+   "url": "https://www.stheadline.com/breaking-news/3647912/葵涌工廈爆炸現場相片曝光-走廊如廢墟假天花全冧-同層單位員工憶述以為地震",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 17:29",
+   "fetched": "2026-12-14 18:54",
+   "summary": "葵涌新豐中心8樓一間食品製作工場今日（14日）發生爆炸，導致3名女子受傷，其中2人昏迷送院。據了解，事發時有員工用電池爐煮醬汁，其間疑電磁爐爆炸肇禍。《星島頭條》取得現場一張相片，清楚見到涉事工場對開的走廊滿目瘡痍，遺下大灘水迹，大量假天花受爆炸衝擊鬆脫跌在地上，電線管亦搖搖欲墜，升降機門變形移位，可見爆炸威力巨大。一",
+   "category": "accident"
+  },
+  {
+   "id": "7af96f41512a",
+   "title": "宏福苑大火︱7棚工追薪逾53萬元 勞資審裁處裁定申索得直 官：宏業非直接僱主但須代償",
+   "url": "https://www.stheadline.com/society/3647895/宏福苑大火7棚工追薪逾53萬元-勞資審裁處裁定申索得直-官宏業非直接僱主但須代償",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 17:02",
+   "fetched": "2026-12-14 18:54",
+   "summary": "宏福苑五級奪命大火後，7名棚工入稟勞資審裁處，向總承建商宏業建築工程有限公司追討去年10月至11月的薪金，合共逾53萬元。案件早前開審，宏業爭議並非棚工的直接僱主，但不爭議根據《僱傭條例》，當分判商拖糧時，大判有代償支付責任。審裁官楊綺娜今裁定棚工申索得直，下令宏業支付欠薪及利息等。楊官拒納棚工指宏業為直接僱主的說法，",
+   "category": "accident"
+  },
+  {
+   "id": "220a9f16a9a1",
+   "title": "雅典警察添3隻中國機械狗 助巡查林地防山火",
+   "url": "https://www.stheadline.com/realtime-china/3647829/雅典警察添3隻中國機械狗-助巡查林地防山火",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 17:00",
+   "fetched": "2026-12-14 18:54",
+   "summary": "中國科技一日千里，智能裝備早已走出工廠、走入生活，應用於國防領域，如今更遠赴海外落地執勤。近日，三隻來自中國的機械狗成為希臘首都雅典警察的新拍檔，穿行山坡林地，協助巡查山火隱患。 相關新聞：希臘山火持續 3名消防員救火殉職 今年被焚逾4萬公頃土地 據《新華社》報道，雅典市政府負責市政警察事務的副市長埃萊妮．宗蒂魯（El",
+   "category": "news"
+  },
+  {
+   "id": "e51db682bbd4",
+   "title": "葵涌食品製作工場起火釀3傷 2人昏迷送院 疑電磁爐爆炸肇禍",
+   "url": "https://www.stheadline.com/breaking-news/3647859/葵涌食品製作工場起火釀3傷-2人昏迷送院-疑電磁爐爆炸肇禍",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 16:32",
+   "fetched": "2026-12-14 18:54",
+   "summary": "葵涌國瑞路一間食品製作工場發生火警，期間一度傳出爆炸聲。今日（14日）下午3時許，警方接獲報案，指國瑞路88號新豐中心一單位發生火警，現場一度傳出爆炸聲，有冷氣機更受爆炸衝擊鬆脫，懸吊於半空。事件中，3名女子受傷，其中兩人昏迷，分別面部、手部及大腿大面積燒傷，須以敷料覆蓋傷口，由救護車送往瑪嘉烈醫院搶救，其餘一人則清醒",
+   "category": "accident"
+  },
+  {
+   "id": "0bdff5e04122",
+   "title": "葵涌新豐中心火警三人受傷 其中兩人昏迷",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881467-20261214.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 16:14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 消防到場後大致將火救熄。 編輯：李俊傑",
+   "category": "accident"
+  },
+  {
+   "id": "fe61e0e3b382",
+   "title": "梁傑財案丨王君馨發聲望討回公道 爆紐約搭地鐵屢遇露械非禮 生完第二胎誓學自衛術護女",
+   "url": "https://www.stheadline.com/film-drama/3647857/梁傑財案丨王君馨發聲望討回公道-爆紐約搭地鐵屢遇露械非禮-生完第二胎誓學自衛術護女",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 16:00",
+   "fetched": "2026-12-14 18:54",
+   "summary": "美國紐約於感恩節前夕（11月25日），42歲華人移民廚師梁傑財下班搭乘地鐵返家時，不幸遭三名未成年男女無故圍毆重創，留醫9日後因傷重不治，遺下一名年幼兒子。王君馨日前在社交平台上載了一段長逾10分鐘的自拍短片，並貼出長文哀悼。現正懷有第二胎、身懷8個月身孕的她，在帖文中寫道：「梁傑財是一位父親、兒子、丈夫和勤奮的廚師。",
+   "category": "accident"
+  },
+  {
+   "id": "e209a9e80ed1",
+   "title": "印度地下煤礦井爆炸 致至少2死逾40人受困",
+   "url": "https://www.stheadline.com/realtime-world/3647850/印度地下煤礦井爆炸-致至少2死逾40人受困",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 15:46",
+   "fetched": "2026-12-14 18:54",
+   "summary": "印度東部西孟加拉邦（West Bengal）周日晚發生嚴重煤礦爆炸事故。官方消息證實，這起意外已造成至少2名礦工不幸喪生，另有逾40人受困於地底，生死未卜。 事故原因仍有待調查 事發地點位於西孟加拉邦阿桑索爾市（Asansol）附近的庫爾蒂（Kulti）地區，涉事礦井為「奇納庫里三號煤礦」（Chinakuri No. ",
+   "category": "accident"
+  },
+  {
+   "id": "4656d3480ff1",
+   "title": "深井青山公路三車串燒 二人受傷送院",
+   "url": "https://www.stheadline.com/breaking-news/3647841/深井青山公路三車串燒-二人受傷送院",
+   "source_id": "stheadline",
+   "source_label": "星島頭條",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 15:10",
+   "fetched": "2026-12-14 18:54",
+   "summary": "今（14日）午1時許，深井青山公路發生三車串燒意外，涉及兩部私家車及巴士，其中一部掛P牌的灰黑色私家車撞開鐵欄，剷上行人路，撞到小學圍牆始停下，意外中共二人受傷，警方正調查意外原因。",
+   "category": "accident"
+  },
+  {
+   "id": "774bc2e6ea14",
+   "title": "香港動植物公園一棵香椿屬古樹名木有倒塌風險 康文署下周一移除",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881463-20261214.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 14:59",
+   "fetched": "2026-12-14 18:54",
+   "summary": "康文署將於本月21日移除香港動植物公園一棵健康及結構狀況欠佳的古樹名木，以保障公眾安全。 有關的古樹名木是一棵香椿，高約17米，於《古樹名木冊》內的編號為LCSD CW/53。 康文署自2019年開始，發現該樹健康及結構欠佳，樹幹出現中空情況，署方一直進行定期檢查和護養，包括定期清理樹冠、縮減樹冠、安裝動態拉纜系統、鬆",
+   "category": "accident"
+  },
+  {
+   "id": "7146a31be04a",
+   "title": "兩名共同業主屢不遵從清拆令被判罰款逾十一萬元",
+   "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400250.htm",
+   "source_id": "gia",
+   "source_label": "香港政府新聞公報(含勞工處)",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14 11:00",
+   "fetched": "2026-12-14 18:54",
+   "summary": "​兩名共同業主由於屢不遵從根據《建築物條例》（第123章）發出的清拆令，上周五（十二月十一日）在屯門裁判法院被定罪及判罰款合共117,280元，當中69,280元屬就罪行持續的日數所判的罰款。 有關個䅁涉及元朗金輝徑一幢商住大廈兩個單位平台上的兩個面積合共約95平方米的搭建物。該等僭建物並無事先獲得屋宇署的批准及同意，",
+   "category": "news"
+  },
+  {
+   "id": "ee9ebdd5e811",
+   "title": "哥倫比亞東北部無人機襲擊 六名軍人死亡",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881384-20261214.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-14 03:26",
+   "fetched": "2026-12-14 18:54",
+   "summary": "哥倫比亞東北部北桑坦德省阿夫雷戈市發生無人機襲擊事件，造成軍人六死四傷。 軍方發表聲明譴責襲擊，指受傷的軍人已被送院救治，軍方正採取措施保障當地安全。 新華社報道，阿夫雷戈市所在的卡塔通博地區，非法武裝活動頻繁，目前未有組織承認責任。 編輯：許敬軒",
+   "category": "news"
+  },
+  {
+   "id": "e041a4bd4a19",
+   "title": "塞爾維亞不排除導致軍工廠爆炸任何可能 將加強保護關鍵國防設施",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881381-20261214.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-14 01:46",
+   "fetched": "2026-12-14 18:54",
+   "summary": "塞爾維亞首都貝爾格萊德郊區巴里奇軍工廠爆炸事件，救援人員星期日再發現三具遺體，增至14人死亡，超過1700人受傷，爆炸原因有待調查。 代行總統職權的國民議會議長丘皮奇在國家安全委員會會議後表示，各界對於其他國防工業設施及電力系統的安全感到擔憂，因此宣布加強保護關鍵國防設施。 他說，爆炸現場情況正趨於穩定，但仍然存在危險",
+   "category": "news"
+  },
+  {
+   "id": "13e2f35be7e3",
+   "title": "葵涌工廈疑電磁爐爆炸 冷氣機跌落街 3女受傷2人昏迷",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214152301532-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "f818327141c8",
+   "title": "葵涌食品工場電磁爐爆炸威力大　炸冧牆壁消防門　租戶以為地震",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214165820678-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "30d46bd9ca8e",
+   "title": "葵涌住宅單位煮燶食物釀火警　100人疏散3女子送院救治",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214133019683-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "9ede55a90c0a",
+   "title": "甘肅5.8級地震兩省區增至61死逾百傷　房屋倒塌民眾被埋",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214060715527-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "36b93a63575c",
+   "title": "上水中學12歲男生走廊墮下　倒臥平台昏迷送院救治",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214102043258-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "ffeff806e5cb",
+   "title": "尖沙咀女子留遺書墮海　獲救清醒送院",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214090950842-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "ea414eecf634",
+   "title": "工業意外連年奪命　建造界佔逾9成",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214034011582-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "99a6b3e01498",
+   "title": "遺屬曝年中無休被拖糧　工傷冇賠償",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214033506633-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "15d131521dfd",
+   "title": "油麻地62歲酒樓男工意外摔倒　昏迷送院治理",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214003014799-1214_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "accident"
+  },
+  {
+   "id": "3096d99ba7b6",
+   "title": "塞爾維亞炸藥廠爆炸增至最少13死 民眾於物資站輪候取水及物資",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881370-20261213.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-13 21:32",
+   "fetched": "2026-12-14 18:54",
+   "summary": "塞爾維亞傳媒引消防消息，炸藥廠爆炸事故增至最少13人死亡。 爆炸於當地周末凌晨發生在首都貝爾格萊德西南郊區的巴里奇地區，約6千名居民疏散到距離較遠的學校或體育中心，又或前往親友家中留宿。在其中一個物資分發中心，大批受影響居民在星期日早上輪候取水及其他生活物資，部分人仍表現驚慌，質疑為何生產爆炸品的廠房竟獲准設於住宅區附",
+   "category": "news"
+  },
+  {
+   "id": "b9d52983918d",
+   "title": "勞工處高度關注今日在深水埗發生的致命工作意外",
+   "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300704.htm",
+   "source_id": "gia",
+   "source_label": "香港政府新聞公報(含勞工處)",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-13 20:45",
+   "fetched": "2026-12-14 18:54",
+   "summary": "勞工處高度關注今日（十二月十三日）在深水埗一建築地盤發生的一宗致命工作意外，意外中一名男工在水缸內工作時暈倒，當場證實不治，另有一名男工受傷。對於在意外中有工友身故及受傷，勞工處十分難過，並對身故工友的家屬及受傷工友致以深切慰問。 勞工處發言人說：「在得知意外發生後，本處已即時派員到意外現場展開調查。我們已向有關承建商",
+   "category": "accident"
+  },
+  {
+   "id": "46dd5aa83eae",
+   "title": "伊朗稱3艘油輪於霍峽觸雷起火 指美軍空中護航無法保障船隻安全",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881368-20261213.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-13 20:36",
+   "fetched": "2026-12-14 18:54",
+   "summary": "伊朗伊斯蘭革命衛隊海軍發聲明說，當地星期六晚以來，3艘運油輪在美軍空中護航下，經過霍爾木茲海峽「未經許可的航線」時觸雷爆炸，並引發大火。 聲明說，其中一艘運油輪在霍爾木茲海峽東部水域觸雷，另外兩艘在阿曼蓋奈姆島以北水域觸雷。此外，美軍損失一架無人機。 聲明強調，霍爾木茲海峽仍處於革命衛隊海軍監控及管控之下，美軍空中護航",
+   "category": "news"
   },
   {
    "id": "7ea8acd3a26a",
@@ -243,35 +594,9 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-13 17:02",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "塞爾維亞全國哀悼三日，悼念首都貝爾格萊德郊區巴里奇炸藥廠爆炸的死難者。 爆炸造成最少11人死亡，超過1700人受傷。看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應急指揮部將制定具體方案，為災民提供食物、衣物和住所。 不少住在涉事炸藥廠附近的居",
    "category": "news"
-  },
-  {
-   "id": "8382e1ef66a4",
-   "title": "也門胡塞武裝稱襲擊沙特境內設施 指回應沙特向民用目標施襲",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881353-20261213.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-13 16:14",
-   "fetched": "2026-12-13 18:07",
-   "summary": "也門胡塞武裝組織在當地星期六晚宣布，對沙特阿拉伯境內的能源設施、港口、金融區及邊防部隊，採取5次軍事行動，引發火警，導致設施受損及沙特軍方人員傷亡。 胡塞武裝軍事發言人薩雷亞透過組織控制的電視台發聲明說，今次軍事行動是回應沙特襲擊也門薩那及胡塞武裝控制區的港口、島嶼、工廠等民用目標，胡塞武裝將繼續在沙特境內縱深地區開展",
-   "category": "news"
-  },
-  {
-   "id": "112e1adb91fc",
-   "title": "勞工處正調查長沙灣道工業意外原因 消防曾派85人到場拯救",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881347-20261213.htm",
-   "source_id": "rthk_local",
-   "source_label": "香港電台·本地新聞",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 14:55",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道一個地盤發生工業意外，兩名工人懷疑墮坑，其中一名工人證實死亡，另一人送院時清醒。 消防表示，今早8時40分接報，兩名工人懷疑跌落約5米深的坑，消防派出12輛消防車、8輛救護車及一輛救護電單車，85名人員到場拯救。其中一名工人在場證實死亡，另外一名工人送往瑪嘉烈醫院治理。 現場是建築中的地盤，現場消息指，兩名工人",
-   "category": "accident"
   },
   {
    "id": "13b3dc6ebc57",
@@ -282,60 +607,8 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-13 14:40",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "​勞工處現正調查今日（十二月十三日）上午在深水埗發生的一宗致命工作意外，意外中一名男子死亡及一名男子受傷。 勞工處接報後已即時派員到現場，現正就意外原因展開調查。",
-   "category": "accident"
-  },
-  {
-   "id": "d4bb18e49bc1",
-   "title": "海關機場截美國包裹 揭暗藏13隻瀕危活龜",
-   "url": "https://www.stheadline.com/breaking-news/3647488/海關機場截美國包裹揭暗藏13隻瀕危活龜",
-   "source_id": "stheadline",
-   "source_label": "星島頭條",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 13:42",
-   "fetched": "2026-12-13 18:07",
-   "summary": "海關今（13日）在機場透過風險評估，檢查一件由美國進口至香港、報稱為陶瓷杯的包裹。經檢查後，關員於包裹中發現13隻懷疑受管制屬瀕危物種的活龜，估計市值共約1.5萬元。案件已轉交漁農自然護理署跟進。 根據《保護瀕危動植物物種條例》（第586章），任何人如非按照《條例》規定進出口或管有瀕危物種均屬違法。一經定罪，最高可被判",
-   "category": "news"
-  },
-  {
-   "id": "d209d94c3b5d",
-   "title": "馬場密探048｜「馬寶寶」大熱拔頭籌",
-   "url": "https://www.stheadline.com/realtime-racing/3647480/馬場密探048馬寶寶大熱拔頭籌",
-   "source_id": "stheadline",
-   "source_label": "星島頭條",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 13:07",
-   "fetched": "2026-12-13 18:07",
-   "summary": "今日沙田馬場香港國際賽事，頭場四班千二米，蘇偉賢馬房的「馬寶寶」，強配應屆法國冠軍騎師巴米高，起步搶岀貼欄領放，就此大熱贏馬，先拔頭籌。 蘇偉賢剛周四生日，旗下的「馬寶寶」在巴米高發揮下勝出第一場四班千二米賽事，補祝生日。蘇偉賢說：「巴米高一定幫到「馬寶寶」的發揮，較早前我派馬遠征杜拜，曾經被困於杜拜，不時與同樣遭遇的",
-   "category": "accident"
-  },
-  {
-   "id": "9c0ae51ccade",
-   "title": "長沙灣道奪命工傷 58歲男工人水缸工作突暈倒當場不治 同事救人亦告昏迷",
-   "url": "https://www.stheadline.com/breaking-news/3647441/長沙灣道奪命工傷-58歲男工人水缸工作突暈倒當場不治-同事救人亦告昏迷",
-   "source_id": "stheadline",
-   "source_label": "星島頭條",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 12:49",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣發生工業意外。今日（13日）早上8時許，兩名工人於長沙灣道282至284號一個建築地盤工作，其間受傷昏迷，消防員帶同氧氣樽拯救，大約兩小時後，消防將二人救起，其中一名59歲姓王男工人陷入昏迷，眼角流血，最終搶救無效，當場證實死亡；另一名69歲姓余男工人則表示頭暈，由救護車送院治理。 據了解，姓王死者為一名雜工，負",
-   "category": "accident"
-  },
-  {
-   "id": "3479047eefc8",
-   "title": "長沙灣道地盤工業意外 其中一人證實死亡",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881338-20261213.htm",
-   "source_id": "rthk_local",
-   "source_label": "香港電台·本地新聞",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 12:43",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道一個地盤早上發生工業意外，兩名工人懷疑墮坑，其後被救出。其中一名年約60歲工人，證實死亡。另外一名年約69歲工人送院時清醒。 警方表示，早上8時許接報，兩名男工人在長沙灣道280號一個地盤，懷疑墮進約5米深坑。 編輯：任順熙",
    "category": "accident"
   },
   {
@@ -347,48 +620,9 @@
    "region": "HK",
    "kind": "weather",
    "date": "2026-12-13 12:30",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "現時並無警告生效。",
    "category": "news"
-  },
-  {
-   "id": "e2d3f0f2e52c",
-   "title": "長沙灣道地盤工業意外兩名工人被救出 一人昏迷一人清醒",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881336-20261213.htm",
-   "source_id": "rthk_local",
-   "source_label": "香港電台·本地新聞",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 11:54",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道一個地盤早上發生工業意外，懷疑墮坑的兩名工人已被救出，一人昏迷，另一人送院時清醒。 警方表示，早上8時許接報，兩名男工人在長沙灣道280號一個地盤，懷疑墮進約5米深坑。 編輯：任順熙",
-   "category": "accident"
-  },
-  {
-   "id": "4c88de975ce5",
-   "title": "梁傑財案︱捐款暫停累計逾1233萬美元 特朗普再促修改少年刑法",
-   "url": "https://www.stheadline.com/realtime-china/3647460/梁傑財案捐款暫停累計逾1233萬美元-特朗普再促修改少年刑法",
-   "source_id": "stheadline",
-   "source_label": "星島頭條",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 11:35",
-   "fetched": "2026-12-13 18:07",
-   "summary": "廣東廚師42歲的梁傑財（Jiecai Liang）上月25日在美國布魯克林一個地鐵站遭襲擊，昏迷留醫逾一周後，於12月4日傷重不治，而他的表弟吳繼明（Jimmy Wu）就此案發起的募捐已暫停，金額已超1233萬美元；美國總統特朗普此前就梁傑財案再次表態，稱必須盡快修改有關未成年人犯刑事之法律規定。 善款或會由專業人士處",
-   "category": "accident"
-  },
-  {
-   "id": "4afa4717af81",
-   "title": "長沙灣道地盤工業意外一名工人被救出 送院時清醒",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881330-20261213.htm",
-   "source_id": "rthk_local",
-   "source_label": "香港電台·本地新聞",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 11:19",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道一個地盤發生工業意外。兩名工人懷疑墮坑，其中一人已被救出，由擔架送上救護車，送院時清醒。 現場是長沙灣道280號，警方表示，早上8時許接報，兩名男工人墮進約5米深坑。多名消防人員到場救援，警方及救護車在場戒備。 編輯：任順熙",
-   "category": "accident"
   },
   {
    "id": "a14f1cd3f0fc",
@@ -399,138 +633,8 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-13 09:52",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "鑑於天文台已發出暴雨警告，勞工處提醒僱主及承建商，當僱員在進行電力工作或處理電力作業裝置時，須採取所需的工作安排及適當安全措施，以保障僱員的工作安全。 勞工處發言人今日（十二月十三日）表示，僱主及承建商須盡量避免委派僱員在受暴雨天氣影響的地方進行電力工作（如電弧焊接工作）或處理電力作業裝置，及應參考勞工處出版的《惡劣天",
-   "category": "news"
-  },
-  {
-   "id": "15f9a6a96898",
-   "title": "長沙灣道地盤兩男子懷疑墮坑昏迷 救護人員正在場拯救",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881322-20261213.htm",
-   "source_id": "rthk_local",
-   "source_label": "香港電台·本地新聞",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 09:44",
-   "fetched": "2026-12-13 18:07",
-   "summary": "長沙灣道一個地盤發生工業意外，兩名工人懷疑墮坑昏迷。 現場是長沙灣道280號，警方早上8時許接報，兩名工人在地盤墮入一個約5米深坑，據報昏迷。救護人員正在場拯救。 現場亦發現懷疑不明氣體，救護車在現場戒備。 編輯：任順熙",
-   "category": "accident"
-  },
-  {
-   "id": "3a20265faa82",
-   "title": "塞國炸藥廠爆炸逾千七死傷 全國哀悼三日 當局將妥善安置災民",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881309-20261213.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-13 01:25",
-   "fetched": "2026-12-13 18:07",
-   "summary": "塞爾維亞首都貝爾格萊德郊區巴里奇炸藥廠爆炸事件，已造成11人死亡，超過1700人受傷，政府決定把星期日起一連三日定為全國哀悼日。中國駐塞爾維亞大使館證實，鄰近兩間中資企業的20多名中方員工受傷。 看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應",
-   "category": "news"
-  },
-  {
-   "id": "be6e1bd5228e",
-   "title": "深水埗地盤2男工疑水缸內昏迷 被困逾2小時獲救 1死1傷",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261213/bkn-20261213091520282-1213_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "40131f7c0fcb",
-   "title": "深水埗地盤男工墮坑亡 勞聯促勞工處檢視工地深坑水缸安全措施",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261213/bkn-20261213161133863-1213_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "news"
-  },
-  {
-   "id": "18de2eee20c8",
-   "title": "將軍澳女子墮樓　當場不治",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261213/bkn-20261213055553919-1213_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "ca5854be5330",
-   "title": "傳老闆墮樓亡　多地旅居點停擺會員難退款",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261213/bkn-20261213041105563-1213_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "fa6c59578787",
-   "title": "35歲女子長沙灣住所暈倒　送院證實死亡",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261213/bkn-20261213004721282-1213_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "a894f7b69a64",
-   "title": "塞爾維亞炸藥廠爆炸波及鄰近兩中資企業 20多名中方員工受傷",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881304-20261212.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 22:45",
-   "fetched": "2026-12-13 18:07",
-   "summary": "中國駐塞爾維亞大使館證實，受貝爾格萊德郊區發生的炸藥廠爆炸事故波及，鄰近的兩家中資企業的20多名中方員工受傷，無人死亡。 編輯：羅宇光",
-   "category": "news"
-  },
-  {
-   "id": "777d5585a797",
-   "title": "貝爾格萊德炸藥廠爆炸增至最少11死 逾1600人受傷",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881302-20261212.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 21:39",
-   "fetched": "2026-12-13 18:07",
-   "summary": "塞爾維亞首都貝爾格萊德郊區炸藥廠爆炸事故，增至最少7人死亡，包括一名消防救援人員，另有超過1600人受傷。 新華社較早時引述中國駐塞爾維亞大使館消息，受事故波及，目前有14名中國公民留醫。 爆炸發生在當地星期六凌晨。英國廣播公司引述專家指，事發時在15分鐘內錄得10次爆炸，並觀測到一次輕微地震。 編輯：羅宇光",
-   "category": "news"
-  },
-  {
-   "id": "a804547cc48a",
-   "title": "塞爾維亞炸藥廠爆炸增至最少7死 官員稱未能排除人為破壞可能性",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881300-20261212.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 20:53",
-   "fetched": "2026-12-13 18:07",
-   "summary": "塞爾維亞首都貝爾格萊德郊區一間炸藥廠，發生猛烈爆炸，周邊大量民房嚴重受損，增至最少7人死亡，包括一名消防救援人員。另有超過1300人受傷。 當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。 看守國防部長加希奇說，現階段他未能排除工廠被人為破壞的可能性，承諾徹查所有情況，必定向責任者追究。 新華社引述中國駐塞爾維亞大",
    "category": "news"
   },
   {
@@ -542,7 +646,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-12 14:02",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "消防處今日（十二月十二日）於消防及救護學院舉行冬季防災應急巡禮暨消防處卓越「樓宇應急同行伙伴」頒獎典禮，推廣冬季防災應急信息，並配合年度主題，表揚簽署及積極落實《樓宇應急準備約章》的物業管理機構。 今年主題為「提升樓宇消防治理，強化防災應急能力」，旨在匯聚物業管理公司、註冊消防裝置承辦商及市民的力量，共同提升樓宇消防安",
    "category": "news"
   },
@@ -555,7 +659,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-12 00:39",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "She defeated current ranking member Bobby Scott and will take the gavel when the 120th Congress begins in January.",
    "category": "news"
   },
@@ -568,7 +672,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-12 00:38",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "The safety agency says it’s interested in evidence about both the benefits and the hazards.",
    "category": "news"
   },
@@ -581,7 +685,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-12 00:38",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Researchers caution that more study is needed.",
    "category": "news"
   },
@@ -594,7 +698,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 23:55",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "下稿代立法會秘書處發出： 香港特別行政區（香港特區）立法會發言人今日（十二月十一日）表示，強烈不滿和堅決反對美國「國會及行政當局中國委員會」發表的所謂報告，當中有關香港特區在囚人士的篇章屬失實和偏頗陳述，蓄意將被依法定罪並判刑的鄒幸彤及黎智英美化為所謂「政治犯」，肆意詆毀「一國兩制」，並對香港特區司法制度、法治、人權及",
    "category": "news"
   },
@@ -607,7 +711,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 20:40",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "為全面提升香港整體網絡安全防禦能力，政府較早前公布十八項強化措施，當中包括由數字政策辦公室（數字辦）統籌香港網絡安全事故協調中心於十二月一日推出「社區AI保安掃描計劃」。該計劃為合資格中小企業及非政府機構的高風險系統提供免費一次性人工智能（AI）保安掃描及整改後複檢。計劃反應踴躍，截至昨日（十二月十日）已接獲超過500",
    "category": "accident"
   },
@@ -620,7 +724,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 11:22",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "​註冊承建商紀律委員會（紀律委員會）早前根據《建築物條例》，完成對兩名註冊小型工程承建商及一名獲授權簽署人的紀律研訊，裁定他們因觸犯與建築工程有關的罪行被法庭定罪，須予以紀律處分。 紀律委員會於十一月二十三日頒布的書面裁決及命令今日（十二月十一日）在憲報刊登，詳情載於以下連結： 個案一 : egazette.gld.g",
    "category": "news"
   },
@@ -633,7 +737,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 11:05",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "​政府今日（十二月十一日）刊憲，建議修訂洪水橋／厦村新發展區前期工程第三期及第二階段工程工地平整及基礎設施的道路工程，旨在為工程的最新規劃發展提供必要的基礎設施。 修訂建議的詳情載於附件，公眾可於辦公時間在下列政府辦事處查閱有關修訂圖則和修訂計劃︰ 香港中環統一碼頭道三十八號 海港政府大樓地下 中西區民政諮詢中心 新界",
    "category": "news"
   },
@@ -646,7 +750,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 09:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "​政府今日（十二月十一日）在憲報刊登《2026年僱員再培訓（修訂）條例》（《修訂條例》），《修訂條例》將於二○二七年四月一日生效，僱員再培訓局（再培訓局）會由當天起易名為技能提升局，並會在同月推出為期18個月的AI技能提升計劃，包括針對職場應用的免費全民網上課程，修畢者可免費選修進階課程，詳情稍後公布。 勞工及福利局局",
    "category": "news"
   },
@@ -654,12 +758,12 @@
    "id": "855396c0a5ee",
    "title": "再培訓局明年4月易名技能提升局",
    "url": "https://www.news.gov.hk/chi/2026/12/20261211/20261211_104817_540.html",
-   "source_id": "news_top",
-   "source_label": "香港政府新聞網·頭條",
+   "source_id": "news_ticker",
+   "source_label": "香港政府新聞網·新聞速遞(即時)",
    "region": "HK",
    "kind": "news",
    "date": "2026-12-11 00:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "政府今日在憲報刊登《2026年僱員再培訓（修訂）條例》。修訂條例明年4月1日生效，僱員再培訓局當日起易名為技能提升局，同月推出為期18個月的AI技能提升計劃，包括針對職場應用的免費全民網上課程，修畢者可免費選修進階課程。 勞工及福利局局長孫玉菡表示，技能提升局將肩負推動全民持續技能提升的重要職能，並延續服務本地基層勞工",
    "category": "news"
   },
@@ -672,7 +776,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 21:40",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "The belief that e-cigarettes are a safer alternative to cigarettes “doesn’t fully hold up,” health experts say.",
    "category": "news"
   },
@@ -685,7 +789,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 18:34",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Ross Duffy, from Kilmarnock, fell about 20 feet while installing solar panels on roof in North Yorkshire. The 21-year-old’s mum Theresa says he was the ‘life an",
    "category": "news"
   },
@@ -698,7 +802,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 04:47",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "“The scam text messages are not all the same, but at least some of them include mention of a safety notice.”",
    "category": "news"
   },
@@ -711,7 +815,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 03:36",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "The charter will expire in November 2028. New committee members were announced in March.",
    "category": "news"
   },
@@ -724,7 +828,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 03:30",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Agency administrator Jonathan Morrison says the technology “has not progressed as much as expected.”",
    "category": "news"
   },
@@ -737,7 +841,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 20:36",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Carpenter fell through roof panel of shed in Torrington in Devon The man suffered fractures to his ribs, hand, wrist and skull as well as a bleed on the brain F",
    "category": "news"
   },
@@ -750,7 +854,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 02:40",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Fatalities related to these injuries “are preventable through addressing common hazards,” researchers say.",
    "category": "news"
   },
@@ -763,7 +867,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 02:35",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "The annual initiative also included passenger vehicles.",
    "category": "news"
   },
@@ -776,7 +880,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 02:30",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "The site asks four questions intended to make submissions easier.",
    "category": "news"
   },
@@ -789,7 +893,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 00:10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Fifteen people were exposed to blast furnace gas containing up to 25% carbon monoxide. Two people with the highest exposures, of up to 1,800 parts per million, ",
    "category": "news"
   },
@@ -802,7 +906,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-08 23:55",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "HSE investigation launched after young worker develops rare cancer found sports car maker failed to control the risks from wood dust Inspectors found Morgan Mot",
    "category": "news"
   },
@@ -815,7 +919,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-08 18:28",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "HSE’s final Opinion proposes restricting the use and market of firefighting foams that contain PFAS (per- and polyfluoroalkyl substances) Transition periods wou",
    "category": "news"
   },
@@ -828,7 +932,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-07 19:23",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Forged Solutions Group Ltd provides specialist metal forging for the advanced aerospace, defence and space industries A worker was seriously injured during a li",
    "category": "news"
   },
@@ -841,7 +945,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-06 00:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "「市民願意支持和購買我們的產品，這份認可，對我來說是很大的鼓勵，讓我知道自己仍有能力貢獻社會。」 還押在囚人士阿忠（化名）在赤柱監獄的三維產品創意設計工場工作，主要負責三維圖像設計、操作三維打印機，以及檢查製成品的品質。 他說，加入工場、製作產品，讓他重拾自信。 與時並進 重拾自信 懲教署一直透過「徵心製造」品牌，公開",
    "category": "news"
   },
@@ -854,7 +958,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-04 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "HOLDING BAD ACTORS ACCOUNTABLE GROWING SAFETY LEADERS DATES TO REMEMBER SAFETY IS ALWAYS IN SEASON EQUIPPING WORKPLACES FOR SUCCESS STRONGER THAN SILENCE ASK OS",
    "category": "news"
   },
@@ -867,7 +971,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-03 21:25",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "Catastrophic fire destroyed factory site after substance ignited Father or two killed after being engulfed in flames Leeson Polyurethanes was fined £774,400 A W",
    "category": "news"
   },
@@ -880,7 +984,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-03 20:33",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "60-day consultation seeks scientifically-backed views on draft renewal assessment for glyphosate to ensure it meets strict health and environmental criteria Sta",
    "category": "news"
   },
@@ -893,7 +997,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-02 23:32",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "A visiting HGV driver suffered multiple fractures and permanent lung damage after being run over by a telehandler during loading operations. Barry Rimmer, 62, h",
    "category": "news"
   },
@@ -906,7 +1010,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-02 20:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "December 2, 2026",
    "category": "news"
   },
@@ -919,20 +1023,20 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-02 18:13",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "An employee suffered a cracked pelvis and broken rib after falling nearly four metres from the top of a road tanker. Abbey Logistics Group Limited failed to put",
    "category": "news"
   },
   {
-   "id": "2596678d1f42",
-   "title": "2026年全国防汛抗旱应急管理工作会议在江西九江召开 2026-12-11 19:37",
-   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261211_742366.shtml",
+   "id": "d06a1250aadd",
+   "title": "国家防减救灾委办公室、应急管理部持续组织联合会商 调度部署低温雨雪冰冻灾害防范应对工作 2026-12-14 17:38",
+   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261214_742659.shtml",
    "source_id": "mem_cn",
    "source_label": "中華人民共和國應急管理部",
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -945,7 +1049,46 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "news"
+  },
+  {
+   "id": "a240b54dd464",
+   "title": "国家防减救灾委办公室、应急管理部组织多部门会商调度低温雨雪冰冻灾害防范应对工作 2026-12-11 19:21",
+   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261211_742363.shtml",
+   "source_id": "mem_cn",
+   "source_label": "中華人民共和國應急管理部",
+   "region": "CN",
+   "kind": "news",
+   "date": "2026-12",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "news"
+  },
+  {
+   "id": "45aec364ef12",
+   "title": "国家防减救灾委办公室、应急管理部会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作 2026-12-13 18:18",
+   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml",
+   "source_id": "mem_cn",
+   "source_label": "中華人民共和國應急管理部",
+   "region": "CN",
+   "kind": "news",
+   "date": "2026-12",
+   "fetched": "2026-12-14 18:54",
+   "summary": "",
+   "category": "news"
+  },
+  {
+   "id": "2596678d1f42",
+   "title": "2026年全国防汛抗旱应急管理工作会议在江西九江召开 2026-12-11 19:37",
+   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261211_742366.shtml",
+   "source_id": "mem_cn",
+   "source_label": "中華人民共和國應急管理部",
+   "region": "CN",
+   "kind": "news",
+   "date": "2026-12",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -958,7 +1101,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-24 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "SAFETY IS NO WASTE OF TIME JOIN OUR TEAM DATES TO REMEMBER HOME SAFE FOR THE HOLIDAYS PAVING THE WAY TO SAFETY EXCELLENCE TOTAL WORKER HEALTH YOU ASK... WE ANSW",
    "category": "news"
   },
@@ -971,7 +1114,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-16 20:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "November 16, 2026",
    "category": "news"
   },
@@ -984,7 +1127,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-16 20:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "November 16, 2026",
    "category": "news"
   },
@@ -997,7 +1140,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-03 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "ENERGIZED FOR SAFETY PREVENTING TRENCHING HAZARDS DATES TO REMEMBER LISTEN UP! PARTNERSHIPS THAT PROTECT SAFETY AT EVERY LEVEL YOUR RIGHT TO REPORT OSHA CLASSRO",
    "category": "news"
   },
@@ -1010,7 +1153,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1023,7 +1166,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1036,7 +1179,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1049,7 +1192,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1062,7 +1205,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1075,7 +1218,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-21 20:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "October 21, 2026",
    "category": "news"
   },
@@ -1088,7 +1231,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-15 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "NEW ALLIANCE AIMS TO PREVENT SERIOUS INJURIES AND FATALITIES PREPAREDNESS SAVE LIVES TRAINING GRANTS AWARDED DATES TO REMEMBER A CAREER PROTECTING WORKERS SIX K",
    "category": "news"
   },
@@ -1101,7 +1244,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-13 20:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "October 13, 2026US Labor Department finds 6 New York, New Jersey construction employers exposed workers to safety hazards, assesses combined $648K in penalties",
    "category": "news"
   },
@@ -1114,7 +1257,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1127,7 +1270,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1140,7 +1283,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1153,7 +1296,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1166,7 +1309,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1179,7 +1322,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1192,7 +1335,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1205,7 +1348,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1218,7 +1361,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1231,20 +1374,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "news"
-  },
-  {
-   "id": "21c82a028ff4",
-   "title": "我国沿长江及以北地区有降雨过程 国家防总办公室调度部署防汛工作 2026-10-17 15:36",
-   "url": "https://www.mem.gov.cn/xw/bndt/202610/t20261017_736098.shtml",
-   "source_id": "mem_cn",
-   "source_label": "中華人民共和國應急管理部",
-   "region": "CN",
-   "kind": "news",
-   "date": "2026-10",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1257,7 +1387,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-09-24 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "SHARING OSHA�S VISION SAFE TRACTORS SAVE LIVES DATES TO REMEMBER START THE CONVERSATION SAFETY AT EVERY LEVEL YOUR RIGHT TO REPORT YOU ASK�WE ANSWER WHAT�S TREN",
    "category": "news"
   },
@@ -1270,34 +1400,8 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-09-09 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "STRIVING TOWARD SAFETY EXCELLENCE SAFETY AT EVERY LEVEL GET YOUR PASSPORT TO SAFETY DATES TO REMEMBER BE A LIFELINE BETTER TOGETHER SPEAKING OUT FOR SAFETY YOU ",
-   "category": "news"
-  },
-  {
-   "id": "decd52adc84c",
-   "title": "国务院安委会办公室召开全国烟花爆竹安全生产工作视频会议 2026-09-29 18:18",
-   "url": "https://www.mem.gov.cn/xw/bndt/202609/t20260929_717963.shtml",
-   "source_id": "mem_cn",
-   "source_label": "中華人民共和國應急管理部",
-   "region": "CN",
-   "kind": "news",
-   "date": "2026-09",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
-   "category": "news"
-  },
-  {
-   "id": "9d60564c857f",
-   "title": "国务院安委办、应急管理部调度抽查5省市中秋假期安全防范暗访检查工作 2026-09-27 09:09",
-   "url": "https://www.mem.gov.cn/xw/bndt/202609/t20260927_717756.shtml",
-   "source_id": "mem_cn",
-   "source_label": "中華人民共和國應急管理部",
-   "region": "CN",
-   "kind": "news",
-   "date": "2026-09",
-   "fetched": "2026-12-13 18:07",
-   "summary": "",
    "category": "news"
   },
   {
@@ -1309,7 +1413,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-08-07 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "PROTECTING WAREHOUSE WORKERS PARTNERSHIP IN ACTION BEFORE YOU DIG DATES TO REMEMBER STAY SAFE AND CARRY ON CONNECT WITH US PREVENTING TRENCH CAVE-INS BUILDING S",
    "category": "news"
   },
@@ -1322,7 +1426,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-06-23 02:00",
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "JOINING FORCES FOR MARITIME SAFETY SPEAKING UP MATTERS DATES TO REMEMBER CLEARING THE AIR SAFETY AT EVERY LEVEL BETTER TOGETHER MOVING SAFETY FORWARD OSHA CARES",
    "category": "news"
   },
@@ -1335,7 +1439,7 @@
    "region": "HK",
    "kind": "video",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1348,7 +1452,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1361,7 +1465,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1374,7 +1478,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1387,7 +1491,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1400,7 +1504,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1413,7 +1517,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1426,7 +1530,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1439,7 +1543,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1452,7 +1556,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   },
@@ -1465,7 +1569,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-13 18:07",
+   "fetched": "2026-12-14 18:54",
    "summary": "",
    "category": "news"
   }
