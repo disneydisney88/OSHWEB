@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 18:14",
+ "generated_at": "2026-12-17 11:23",
  "description": "由 scripts/update_data.py 自動抓取之官方來源資訊,全部內容版權屬原本機構。",
  "sources": [
   {
@@ -10,7 +10,7 @@
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
    "status": "ok",
    "count": 8,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "news_top",
@@ -19,8 +19,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
    "status": "ok",
-   "count": 2,
-   "fetched": "2026-12-16 18:14"
+   "count": 1,
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "news_law",
@@ -30,7 +30,7 @@
    "url": "https://www.news.gov.hk/tc/categories/law_order/html/articlelist.rss.xml",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "news_admin",
@@ -40,7 +40,7 @@
    "url": "https://www.news.gov.hk/tc/categories/admin/html/articlelist.rss.xml",
    "status": "ok",
    "count": 0,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "rthk_local",
@@ -49,8 +49,8 @@
    "method": "RSS 訂閱",
    "url": "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
    "status": "ok",
-   "count": 1,
-   "fetched": "2026-12-16 18:14"
+   "count": 4,
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "rthk_intl",
@@ -59,8 +59,8 @@
    "method": "RSS 訂閱",
    "url": "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
    "status": "ok",
-   "count": 2,
-   "fetched": "2026-12-16 18:14"
+   "count": 4,
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "stheadline",
@@ -70,7 +70,7 @@
    "url": "https://www.stheadline.com/rss",
    "status": "ok",
    "count": 7,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "oncc",
@@ -79,8 +79,8 @@
    "method": "網頁抓取",
    "url": "https://hk.on.cc/hk/bkn/cnt/news/{ym}/index.html",
    "status": "ok",
-   "count": 4,
-   "fetched": "2026-12-16 18:14"
+   "count": 1,
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "news_ticker",
@@ -89,8 +89,8 @@
    "method": "RSS 訂閱",
    "url": "https://www.news.gov.hk/tc/common/html/ticker.rss.xml",
    "status": "ok",
-   "count": 0,
-   "fetched": "2026-12-16 18:14"
+   "count": 1,
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "mem_cn",
@@ -100,7 +100,7 @@
    "url": "https://www.mem.gov.cn/xw/bndt/",
    "status": "ok",
    "count": 20,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "yt_alert",
@@ -110,7 +110,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLER7fEcUu9f7Vg8z4zUYZiEZWBC9rA4Fc",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "hko_warn",
@@ -120,7 +120,7 @@
    "url": "https://rss.weather.gov.hk/rss/WeatherWarningSummaryv2_uc.xml",
    "status": "ok",
    "count": 1,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "osha",
@@ -130,7 +130,7 @@
    "url": "https://www.osha.gov/news/newsreleases.xml",
    "status": "ok",
    "count": 5,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "osha_qt",
@@ -140,7 +140,7 @@
    "url": "https://www.osha.gov/sites/default/files/quicktakes.xml",
    "status": "ok",
    "count": 8,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "hse",
@@ -150,7 +150,7 @@
    "url": "https://press.hse.gov.uk/feed/",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "shmag",
@@ -160,7 +160,7 @@
    "url": "https://www.safetyandhealthmagazine.com/rss",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   },
   {
    "id": "ohsonline",
@@ -170,7 +170,7 @@
    "url": "https://ohsonline.com/articles/list/news.aspx",
    "status": "ok",
    "count": 10,
-   "fetched": "2026-12-16 18:14"
+   "fetched": "2026-12-17 11:23"
   }
  ],
  "legal_watch": [
@@ -180,8 +180,8 @@
    "url": "https://www.labour.gov.hk/tc/news/Amendment_Ordinance.htm",
    "hash": "7e51e22617c8fb44",
    "changed": false,
-   "last_checked": "2026-12-16 18:14",
-   "first_seen": "2026-12-16 18:14"
+   "last_checked": "2026-12-17 11:23",
+   "first_seen": "2026-12-17 11:23"
   },
   {
    "id": "ld_legis",
@@ -189,24 +189,206 @@
    "url": "https://www.labour.gov.hk/tc/legislat/contentB3.htm",
    "hash": "48dad30722ce2030",
    "changed": false,
-   "last_checked": "2026-12-16 18:14",
-   "first_seen": "2026-12-16 18:14"
+   "last_checked": "2026-12-17 11:23",
+   "first_seen": "2026-12-17 11:23"
   }
  ],
- "count": 90,
+ "count": 92,
  "items": [
   {
-   "id": "ef9040227a00",
-   "title": "四人疑打邊爐一氧化碳中毒 衞生防護中心提醒須保持室內通風",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881777-20261216.htm",
+   "id": "da2ee213d715",
+   "title": "塞爾維亞炸藥廠爆炸事故 現場明火已撲滅",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881832-20261217.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-17 06:49",
+   "fetched": "2026-12-17 11:23",
+   "summary": "塞爾維亞的炸藥廠爆炸事故，內政部證實經過四天之後，現場的明火已經撲滅。 事發在本月12日，首都貝爾格萊德郊區的巴里奇炸藥廠發生猛烈爆炸，波及附近的巴里奇鎮，釀成嚴重傷亡。 當局表示，現場仍有消防和救援人員戒備，持續監察情況，防止火勢復燃。而搜救隊繼續檢查受爆炸波及的區域，確保沒有危險。 中國駐塞爾維亞大使館早前證實，爆",
+   "category": "news"
+  },
+  {
+   "id": "5ba810a2f8fa",
+   "title": "Safe driving keeps the holidays happy, NSC says",
+   "url": "https://www.safetyandhealthmagazine.com/safe-driving-keeps-the-holidays-happy-nsc-says/",
+   "source_id": "shmag",
+   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-17 06:00",
+   "fetched": "2026-12-17 11:23",
+   "summary": "It’s “the best gift you can give this season,” adds CEO Lorraine M. Martin.",
+   "category": "news"
+  },
+  {
+   "id": "29dfa2af3880",
+   "title": "兩架從俄羅斯飛往土耳其客機接到炸彈威脅 近300人安全撤離",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881817-20261217.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-17 05:07",
+   "fetched": "2026-12-17 11:23",
+   "summary": "兩架從俄羅斯飛往土耳其的客機，飛行途中接到炸彈威脅，搜查後並無發現可疑爆炸品，接近300人安全撤離。 土耳其安塔利亞省政府表示，事發在星期三，其中一班機來自俄羅斯莫斯科、另一班來自俄羅斯新西伯利亞，目的地均為土耳其安塔利亞省。 兩班機上共有283名乘客和16名機組人員，降落後全部人安全撤離，炸彈處理人員隨即登機搜索，沒",
+   "category": "news"
+  },
+  {
+   "id": "deac1ab1dedb",
+   "title": "Unions press MSHA to hold in-person hearings on proposed updates to silica rule",
+   "url": "https://www.safetyandhealthmagazine.com/unions-call-on-msha-to-hold-in-person-hearings-on-updated-proposed-silica-rule/",
+   "source_id": "shmag",
+   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-17 02:29",
+   "fetched": "2026-12-17 11:23",
+   "summary": "They say virtual meetings exclude miners who don’t own a computer or are at remote sites that lack WiFi and cellular data coverage.",
+   "category": "news"
+  },
+  {
+   "id": "9a6a89aea9d0",
+   "title": "港鐵：昨晚觀塘綫列車有人報告車廂有煙 報稱見到充電池冒煙",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881814-20261217.htm",
    "source_id": "rthk_local",
    "source_label": "香港電台·本地新聞",
    "region": "HK",
    "kind": "news",
-   "date": "2026-12-16 17:45",
-   "fetched": "2026-12-16 18:14",
-   "summary": "衞生防護中心正調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案，分別於食肆及住宅發生。 首宗個案涉及一名32歲女子，她上周六在銅鑼灣一間火鍋店用餐時，在房間內使用液體燃料作煮食的火鍋後，出現頭痛、頭暈及心悸，被送往律敦治醫院接受治療，留院期間情況穩定，現已出院。 食環署初步調查顯示，病人在獨立包廂進食火鍋時，懷疑由於室內空氣",
+   "date": "2026-12-17 00:48",
+   "fetched": "2026-12-17 11:23",
+   "summary": "港鐵黃大仙站往調景嶺方向月台，昨晚9時許冒出白煙，警方和消防到場調查，受事件影響，車務一度短暫受影響。 港鐵表示，昨晚約9時45分，一列觀塘綫往調景嶺方向的列車，有乘客報告車廂內有煙，車務控制中心安排車上所有乘客於黃大仙站下車，列車隨即返回車廠檢查。 港鐵說，黃大仙站職員亦曾接到乘客報告，指事發時見到一個充電池冒煙，會",
+   "category": "news"
+  },
+  {
+   "id": "1cc948e3bff1",
+   "title": "深水埗女子危坐大廈外牆石壆逾2小時 終安全獲救送院檢查",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217081735790-1217_00822_001.html",
+   "source_id": "oncc",
+   "source_label": "東方日報·東網on.cc",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-17",
+   "fetched": "2026-12-17 11:23",
+   "summary": "",
    "category": "accident"
+  },
+  {
+   "id": "68595e93e10d",
+   "title": "CVSA study ties ELD tampering to higher crash and out-of-service rates",
+   "url": "https://www.safetyandhealthmagazine.com/cvsa-study-ties-eld-tampering-to-higher-crash-and-out-of-service-rates/",
+   "source_id": "shmag",
+   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-16 23:26",
+   "fetched": "2026-12-17 11:23",
+   "summary": "Electronic logging devices are used to record how long commercial motor vehicle drivers have been on the road.",
+   "category": "news"
+  },
+  {
+   "id": "b7e3ad378161",
+   "title": "Stressful commutes may be hard on the heart",
+   "url": "https://www.safetyandhealthmagazine.com/stressful-commutes-may-be-hard-on-the-heart/",
+   "source_id": "shmag",
+   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-16 23:10",
+   "fetched": "2026-12-17 11:23",
+   "summary": "“The body may be sitting, but the mind is working – and the heart reflects those demands,” a researcher said.",
+   "category": "news"
+  },
+  {
+   "id": "ae89eec4e8ae",
+   "title": "港鐵黃大仙站月台一度有白煙冒出 乘客要離開車廂",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881801-20261216.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-16 22:34",
+   "fetched": "2026-12-17 11:23",
+   "summary": "港鐵黃大仙站往調景嶺方向月台，晚上9時許冒出白煙，有列車上的乘客要離開車廂。警方和消防到場調查。 港鐵表示，正了解事件，而受事件影響，車務一度短暫受影響，其後已回復正常。 編輯：李俊傑",
+   "category": "news"
+  },
+  {
+   "id": "3672a0e91ef8",
+   "title": "日籍男子走私瀕危龜隻及蜥蜴到港罪成 判監20個月",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881797-20261216.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-16 21:18",
+   "fetched": "2026-12-17 11:23",
+   "summary": "一名27歲日本籍男子因走私14隻瀕危龜隻及25隻瀕危蜥蜴到香港，違反《保護瀕危動植物物種條例》及《防止殘酷對待動物條例》，在區域法院被裁定罪名成立，判監20個月。 被告今年3月從南非經迪拜飛抵香港國際機場。海關人員在他的寄艙行李內的兩件衣物及三個膠樽內，發現該批龜隻及蜥蜴。漁護署人員奉召到場檢驗，發現該批動物被包裹於狹",
+   "category": "news"
+  },
+  {
+   "id": "44f27a216e04",
+   "title": "11個月大女嬰感染甲流併發急性壞死性腦病變 留院多日不治",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881792-20261216.htm",
+   "source_id": "rthk_local",
+   "source_label": "香港電台·本地新聞",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-16 20:08",
+   "fetched": "2026-12-17 11:23",
+   "summary": "一名11個月大女嬰感染甲型流感併發急性壞死性腦病變，留院多日後死亡。本港自今年6月下旬進入流感季節，至今持續將近6個月，已錄得5宗兒童感染流感死亡個案。 個案涉及的女嬰過往健康良好，上周五發燒和咳嗽，翌日氣促，被帶到私家醫院求診，其後被轉送到威爾斯醫院兒童深切治療部留醫，呼吸道樣本對甲型流感病毒呈陽性，臨床診斷為甲型流",
+   "category": "accident"
+  },
+  {
+   "id": "878d2f28b59b",
+   "title": "日前公布的兒童流感嚴重個案患者病逝",
+   "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600554.htm",
+   "source_id": "gia",
+   "source_label": "香港政府新聞公報(含勞工處)",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-16 19:45",
+   "fetched": "2026-12-17 11:23",
+   "summary": "衞生署衞生防護中心（中心）日前公布一宗 甲型流感的嚴重個案 ，涉及一名過往健康良好的十一個月大女嬰，她上周五出現發燒，翌日入院，留醫至今日（十二月十六日）不治。 中心總監徐樂堅醫生說：「香港自今年六月下旬進入流感季節，至今已持續將近六個月。最新監測數據顯示，整體流感活躍程度仍高於基線水平。是次流感季節累計已錄得30宗兒",
+   "category": "accident"
+  },
+  {
+   "id": "74aea5208fcf",
+   "title": "習近平就塞爾維亞軍工廠爆炸事故 向塞國代總統丘皮奇致慰問電",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881786-20261216.htm",
+   "source_id": "rthk_intl",
+   "source_label": "香港電台·國際新聞",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-16 19:28",
+   "fetched": "2026-12-17 11:23",
+   "summary": "國家主席習近平就塞爾維亞軍工廠爆炸事故，向塞爾維亞代總統丘皮奇致慰問電。 習近平表示，驚悉塞爾維亞奧布雷諾瓦茨市不幸發生國防軍工廠爆炸事故，造成重大人員傷亡，謹代表中國政府和中國人民，對遇難者表示深切哀悼，向遇難者家屬致以誠摯慰問，祝願傷者早日康復。 中共中央政治局委員、外長王毅，亦向塞爾維亞看守政府外長久里奇致慰問電",
+   "category": "news"
+  },
+  {
+   "id": "ece559f25350",
+   "title": "男子非法進口及殘酷對待瀕危龜隻及蜥蜴被判入獄20個月（附圖）",
+   "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600576.htm",
+   "source_id": "gia",
+   "source_label": "香港政府新聞公報(含勞工處)",
+   "region": "HK",
+   "kind": "news",
+   "date": "2026-12-16 19:20",
+   "fetched": "2026-12-17 11:23",
+   "summary": "​一名二十七歲日本籍男子因走私14隻瀕危龜隻及25隻瀕危蜥蜴到香港，違反《保護瀕危動植物物種條例》（第586章）及《防止殘酷對待動物條例》（第169章），今日（十二月十六日）在區域法院被裁定罪名成立，判處監禁20個月。 該名男子今年三月十二日從南非經迪拜飛抵香港國際機場。海關人員在該名男子寄艙行李內的兩件衣物及三個膠樽",
+   "category": "news"
+  },
+  {
+   "id": "9ed39fc3ce15",
+   "title": "Three companies fined after member of public injured by collapsing demolition site hoarding",
+   "url": "https://press.hse.gov.uk/2026/12/16/three-companies-fined-after-member-of-public-injured-by-collapsing-demolition-site-hoarding/",
+   "source_id": "hse",
+   "source_label": "英國健康與安全局(HSE)",
+   "region": "INTL",
+   "kind": "news",
+   "date": "2026-12-16 18:45",
+   "fetched": "2026-12-17 11:23",
+   "summary": "Three companies have been fined a combined six figure sum after a member of the public was injured when hoarding around a demolition site fell on top of him in ",
+   "category": "news"
   },
   {
    "id": "4360a85b728a",
@@ -217,7 +399,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 17:15",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "衞生署衞生防護中心今日（十二月十六日）正調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案，一宗在食肆發生，另一宗在私人住宅發生。衞生防護中心提醒市民享用火鍋時，應採取措施預防一氧化碳中毒。 首宗個案涉及一名32歲女子，她於十二月十二日在銅鑼灣一間食肆用餐，在房間內使用液體燃料作煮食的火鍋後，出現頭痛、頭暈及心悸，被送往律敦治",
    "category": "accident"
   },
@@ -230,7 +412,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 16:24",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "上水文錦渡路昨日（15日）發生交通意外，一輛私家車駛至沙嶺路附近時撞到一名48歲姓楊男途人，他身體多處受傷昏迷，將他送往威爾斯親王醫院，幸經搶救後一度回復清醒，惟傷勢急轉直下，延至今日（16日）凌晨2時10分傷重不治。 據了解，死者持有中國護照。事件發生於昨日清晨6時許，一輛私家車駛至文錦渡路沙嶺村一間石屎廠對開時，他",
    "category": "accident"
   },
@@ -243,7 +425,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-16 15:48",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "印度東部西孟加拉邦星期日晚發生的煤礦爆炸事故，傳媒引述官員報道，救援人員在井下再發現10具遺體，遇難人數增至18人，仍有大約40名礦工被困井下。 報道說，救援人員正向井下輸送新鮮空氣，並加強礦井通風措施，但井下有毒及易燃易爆氣體積聚、通道受阻等情況，嚴重影響救援工作。 印度煤炭部長兼礦業部長雷迪說，85名陸軍人員已抵達",
    "category": "news"
   },
@@ -256,7 +438,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 15:45",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "白安《路邊野餐》巡迴演唱會自去年冬天起跑，一路走過台北、台中、高雄、北京、深圳等10座城市，並於上週在杭州迎來最終場。原訂於8月底舉行的杭州場，因颱風影響而延期至12月，讓這趟巡演從冬天唱到夏天，再從夏天唱回冬天。當初公布延期消息時，白安曾寫下「我們把夏日留到12月」，沒想到上週杭州天氣暖和如夏日一般，也讓白安笑說：「",
    "category": "accident"
   },
@@ -269,7 +451,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 14:40",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "印度東部西孟加拉邦（West Bengal）13日晚發生嚴重煤礦爆炸事故。官方消息證實，這起意外已造成至少18名礦工不幸喪生；另有逾50人受困於地底，但有救援人員指，他們的生還機會渺茫。 事故原因未明 事發地點位於西孟加拉邦阿桑索爾市（Asansol）附近的庫爾蒂（Kulti）地區，涉事礦井為「奇納庫里三號煤礦」（Ch",
    "category": "accident"
   },
@@ -282,7 +464,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 14:30",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "陳淽菁（原名陳芷菁）母親早前入院接受手術，令她分身乏術、非常忙碌。近日，陳淽菁在社交平台透露自己又迎來新挑戰，因家中的工人姐姐放假返回菲律賓，要到明年1月中才再度來港，導致她要面對家庭與事業的雙重挑戰。日前，陳淽菁將打掃家居的照片上傳至社交平台，更意外讓其複式愛巢曝光。 陳淽菁自認正能量爆棚 陳淽菁昨天（15日）在IG",
    "category": "accident"
   },
@@ -295,7 +477,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 13:24",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "今日（16日）早上11時37分，青衣青敬路31號青衣城二期有消防設備承辦商職員運送滅火筒，其間職員乘搭扶手電梯由一樓往地下，突然有滅火筒意外滾下，砸碎扶手電梯旁的玻璃，並擊傷兩名分別64歲及57歲的男途人。兩名傷者分別手臂及耳朵受傷，由救護車送往瑪嘉烈醫院治理。 網上流出影片，可見事發後一名男子攜着一個滅火筒走出商場，",
    "category": "accident"
   },
@@ -308,7 +490,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 12:58",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "屯門有人自縊身亡。今日（16日）清晨6時29分，良景邨良英樓一名64歲姓梁婦人在家中的房間上吊，其女婿發現大驚，連忙將其解下並報警。女事主昏迷由救護車送往屯門醫院，但終告不治。 據悉女死者身前受情緒病困擾，亦身體患病。警方沒有檢獲遺書，經初步調查，相信她用一條長約120厘米的絲巾上吊，死因有待驗屍後確定。 防止自殺求助",
    "category": "accident"
   },
@@ -321,22 +503,9 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-16 12:47",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "校園綜合管理及電子學習平台eClass證實，其雲端服務於本月14日遭受惡意攻擊，事件涉及未經授權的資料存取，約50所學校受影響。亦有家長反映收到可疑來電，對方能說出家長及子女姓名，就讀的學校及班別等個人資料，並以尚未繳交學費為由，要求家長繳款或點擊可疑連結。香港網絡安全事故協調中心（HKCERT）提醒學校及家長提高警覺",
    "category": "accident"
-  },
-  {
-   "id": "5be98da2bb13",
-   "title": "塞爾維亞炸藥廠爆炸事故據報一名傷者留院多日後不治",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1881684-20261216.htm",
-   "source_id": "rthk_intl",
-   "source_label": "香港電台·國際新聞",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-16 01:33",
-   "fetched": "2026-12-16 18:14",
-   "summary": "塞爾維亞炸藥廠爆炸，據報一名傷者證實傷重不治，令遇難人數增至最少15人。 有當地傳媒星期二報道，一名巴里奇鎮居民身受重傷，留院多日後不治。 事發在本月12日，首都貝爾格萊德郊區的巴里奇炸藥廠發生猛烈爆炸，波及附近的巴里奇鎮，釀成嚴重傷亡。內政部表示，現場火勢大致受控，但由於仍有少量爆炸物殘留，導致發生零星爆炸事件，暫時",
-   "category": "news"
   },
   {
    "id": "910244323f94",
@@ -347,61 +516,9 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-16 00:29",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Chemicals such as silica dust, welding fumes, lead and asbestos “can damage their health, both immediately and over time,” says Chris Trahan Cain.",
    "category": "news"
-  },
-  {
-   "id": "29c8b6e719d0",
-   "title": "一氧化碳中毒 女子食肆包廂打邊爐心悸送院 另一宗1人失去知覺",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216171803084-1216_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-16",
-   "fetched": "2026-12-16 18:14",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "c0771b2d720d",
-   "title": "文錦渡路男途人捱私家車撞　留醫近一日不治",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216163111679-1216_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-16",
-   "fetched": "2026-12-16 18:14",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "7e150b56686b",
-   "title": "青衣城二期滅火筒滾落扶手梯　兩名男途人受傷送院",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216115916341-1216_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-16",
-   "fetched": "2026-12-16 18:14",
-   "summary": "",
-   "category": "accident"
-  },
-  {
-   "id": "4dadfaab0a1b",
-   "title": "東方日報A1：炮彈式猛撞　爆炸乘客亡　跑車司機落網",
-   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216033007314-1216_00822_001.html",
-   "source_id": "oncc",
-   "source_label": "東方日報·東網on.cc",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-16",
-   "fetched": "2026-12-16 18:14",
-   "summary": "",
-   "category": "accident"
   },
   {
    "id": "f569c8e311ba",
@@ -412,7 +529,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 23:08",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "In July, the agency announced a partnership with the Department of Homeland Security.",
    "category": "news"
   },
@@ -425,7 +542,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 22:06",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Worry about losing a job may lead to “rationalizing behaviors such as cutting corners or undermining others as necessary to protect themselves.”",
    "category": "news"
   },
@@ -438,7 +555,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-15 20:35",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "來港宣講中共二十屆五中全會精神的中央宣講團成員、中央黨校（國家行政學院）分管日常工作的副校長（副院長）謝春濤和中央宣講團成員、中國工程院黨組書記、院長張玉卓今日（十二月十五日）上午在香港特別行政區政府勞工及福利局局長孫玉菡和署理政制及內地事務局局長胡健民陪同下，到深水埗東社區客廳調研交流。陪同中央宣講團成員出席的還有中",
    "category": "news"
   },
@@ -451,7 +568,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 18:14",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Landlord given suspended sentence for failing to have gas appliances checked at Burnley property Gas safety is a basic legal requirement for landlords Failure t",
    "category": "news"
   },
@@ -464,7 +581,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-15 11:20",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "大潭峽懲教所一名四十九歲男性羈留者今日（十二月十五日）在公立醫院因病不治。 該名羈留者患有高血壓，一直需要接受院所醫院和公立醫院治療及跟進。他於十二月十四日因身體不適被送往公立醫院接受治療。他於留院期間情況惡化，延至今日凌晨零時五十一分證實不治。 懲教署已將事件通知警方，死因裁判法庭將進行死因研訊。 該名羈留者於二○二",
    "category": "accident"
   },
@@ -477,7 +594,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-15 07:47",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "警方正調查昨日（十二月十四日）在長沙灣發生的致命交通意外，意外中一名男子死亡。 警方昨日晚上約十時十分接獲報案，指一名男子駕駛一輛私家車沿大埔公路－沙田嶺段南行，當駛至近九龍水塘對開時，懷疑越過對面線並與一輛由一名男子駕駛，沿相反方向行駛的輕型貨車相撞。 該兩輛汽車其後起火，消防員到場將火撲熄。 一名二十歲私家車男乘客",
    "category": "accident"
   },
@@ -490,7 +607,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 00:48",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "The regulations are expected to build on heat illness and injury guidance published in April.",
    "category": "news"
   },
@@ -503,7 +620,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 00:39",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "The video is the latest in the “Minute with Marlis” series.",
    "category": "news"
   },
@@ -516,7 +633,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-15 00:30",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "The agency says it focuses on “what is most useful, what is manageable and where a small change could make a real difference.”",
    "category": "news"
   },
@@ -529,7 +646,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-15 00:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "來港宣講中共二十屆五中全會精神的兩位中央宣講團成員，中央黨校（國家行政學院）分管日常工作的副校長（副院長）謝春濤和中國工程院黨組書記、院長張玉卓今日到深水埗東社區客廳調研交流。 特區政府勞工及福利局局長孫玉菡、署理政制及內地事務局局長胡健民陪同。中央人民政府駐香港特別行政區聯絡辦公室副主任張勇一起出席。 兩位中央宣講團",
    "category": "news"
   },
@@ -542,7 +659,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-14 19:40",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "​政府公開就大埔宏福苑火災成立的獨立委員會報告後，發展局隨即宣布會牽頭成立樓宇大型維修專家小組，就樓宇大型維修的宏觀標準、原則及指引提出建議。今日（十二月十四日）專家小組舉行首次會議。 專家小組由發展局常任秘書長（規劃及地政）擔任主席，成員包括來自建造、消防及物業管理等界別的學者、專家和業界人士，以及相關政府部門的代表",
    "category": "accident"
   },
@@ -555,47 +672,21 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-14 18:55",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "赤柱監獄懲教人員今日（十二月十四日）制止在囚人士打鬥。 今日下午十二時零七分，四名年齡介乎二十九歲至四十八歲男性在囚人士在工場內打鬥。懲教人員見狀立即上前制止及召喚支援人員到場。 事件中，兩名在囚人士分別肩部、胸部及手部等受傷，經院所醫生檢查及治理後，無需送院。另一名在囚人士則頭部受傷，經院所醫生檢查及治理後，被轉介到",
    "category": "accident"
-  },
-  {
-   "id": "7146a31be04a",
-   "title": "兩名共同業主屢不遵從清拆令被判罰款逾十一萬元",
-   "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400250.htm",
-   "source_id": "gia",
-   "source_label": "香港政府新聞公報(含勞工處)",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-14 11:00",
-   "fetched": "2026-12-16 18:14",
-   "summary": "​兩名共同業主由於屢不遵從根據《建築物條例》（第123章）發出的清拆令，上周五（十二月十一日）在屯門裁判法院被定罪及判罰款合共117,280元，當中69,280元屬就罪行持續的日數所判的罰款。 有關個䅁涉及元朗金輝徑一幢商住大廈兩個單位平台上的兩個面積合共約95平方米的搭建物。該等僭建物並無事先獲得屋宇署的批准及同意，",
-   "category": "news"
   },
   {
    "id": "9a80e2614a13",
    "title": "樓宇大型維修專家小組商工作重點",
    "url": "https://www.news.gov.hk/chi/2026/12/20261214/20261214_194440_921.html",
-   "source_id": "news_top",
-   "source_label": "香港政府新聞網·頭條",
+   "source_id": "news_ticker",
+   "source_label": "香港政府新聞網·新聞速遞(即時)",
    "region": "HK",
    "kind": "news",
    "date": "2026-12-14 00:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "樓宇大型維修專家小組今日舉行首次會議。專家小組成員參考了獨立委員會報告有關宏福苑起火、火勢迅速蔓延和造成嚴重傷亡成因的分析，同意專家小組首階段工作重點聚焦六大事項。 政府公開就大埔宏福苑火災成立的獨立委員會報告後，發展局隨即宣布牽頭成立樓宇大型維修專家小組，就樓宇大型維修的宏觀標準、原則和指引提出建議。 六大事項分別為",
-   "category": "accident"
-  },
-  {
-   "id": "b9d52983918d",
-   "title": "勞工處高度關注今日在深水埗發生的致命工作意外",
-   "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300704.htm",
-   "source_id": "gia",
-   "source_label": "香港政府新聞公報(含勞工處)",
-   "region": "HK",
-   "kind": "news",
-   "date": "2026-12-13 20:45",
-   "fetched": "2026-12-16 18:14",
-   "summary": "勞工處高度關注今日（十二月十三日）在深水埗一建築地盤發生的一宗致命工作意外，意外中一名男工在水缸內工作時暈倒，當場證實不治，另有一名男工受傷。對於在意外中有工友身故及受傷，勞工處十分難過，並對身故工友的家屬及受傷工友致以深切慰問。 勞工處發言人說：「在得知意外發生後，本處已即時派員到意外現場展開調查。我們已向有關承建商",
    "category": "accident"
   },
   {
@@ -607,60 +698,8 @@
    "region": "HK",
    "kind": "weather",
    "date": "2026-12-13 12:30",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "現時並無警告生效。",
-   "category": "news"
-  },
-  {
-   "id": "0e77bfdc0430",
-   "title": "Rep. Jahana Hayes to lead House Education and Labor Committee",
-   "url": "https://www.safetyandhealthmagazine.com/rep-jahana-hayes-to-lead-house-education-and-labor-committee/",
-   "source_id": "shmag",
-   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 00:39",
-   "fetched": "2026-12-16 18:14",
-   "summary": "She defeated current ranking member Bobby Scott and will take the gavel when the 120th Congress begins in January.",
-   "category": "news"
-  },
-  {
-   "id": "91debbbd5cd0",
-   "title": "NIOSH requests input on use of ‘humanoid’ robots at work",
-   "url": "https://www.safetyandhealthmagazine.com/niosh-requests-input-on-use-of-humanoid-robots-at-work/",
-   "source_id": "shmag",
-   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 00:38",
-   "fetched": "2026-12-16 18:14",
-   "summary": "The safety agency says it’s interested in evidence about both the benefits and the hazards.",
-   "category": "news"
-  },
-  {
-   "id": "693f8bf2ef70",
-   "title": "Study links maternal night-shift work with child developmental concerns",
-   "url": "https://www.safetyandhealthmagazine.com/study-links-maternal-night-shift-work-with-child-developmental-concerns/",
-   "source_id": "shmag",
-   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-12 00:38",
-   "fetched": "2026-12-16 18:14",
-   "summary": "Researchers caution that more study is needed.",
-   "category": "news"
-  },
-  {
-   "id": "8ec40cc98a1a",
-   "title": "Vaping in the home may trigger kids’ asthma, health experts say",
-   "url": "https://www.safetyandhealthmagazine.com/vaping-in-the-home-may-trigger-kids-asthma-health-experts-say/",
-   "source_id": "shmag",
-   "source_label": "Safety+Health 雜誌(美國國家安全委員會)",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-10 21:40",
-   "fetched": "2026-12-16 18:14",
-   "summary": "The belief that e-cigarettes are a safer alternative to cigarettes “doesn’t fully hold up,” health experts say.",
    "category": "news"
   },
   {
@@ -672,7 +711,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-10 18:34",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Ross Duffy, from Kilmarnock, fell about 20 feet while installing solar panels on roof in North Yorkshire. The 21-year-old’s mum Theresa says he was the ‘life an",
    "category": "news"
   },
@@ -685,7 +724,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 20:36",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Carpenter fell through roof panel of shed in Torrington in Devon The man suffered fractures to his ribs, hand, wrist and skull as well as a bleed on the brain F",
    "category": "news"
   },
@@ -698,7 +737,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-09 00:10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Fifteen people were exposed to blast furnace gas containing up to 25% carbon monoxide. Two people with the highest exposures, of up to 1,800 parts per million, ",
    "category": "news"
   },
@@ -711,7 +750,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-08 23:55",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "HSE investigation launched after young worker develops rare cancer found sports car maker failed to control the risks from wood dust Inspectors found Morgan Mot",
    "category": "news"
   },
@@ -724,7 +763,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-08 18:28",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "HSE’s final Opinion proposes restricting the use and market of firefighting foams that contain PFAS (per- and polyfluoroalkyl substances) Transition periods wou",
    "category": "news"
   },
@@ -737,7 +776,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-07 19:23",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Forged Solutions Group Ltd provides specialist metal forging for the advanced aerospace, defence and space industries A worker was seriously injured during a li",
    "category": "news"
   },
@@ -750,7 +789,7 @@
    "region": "HK",
    "kind": "news",
    "date": "2026-12-06 00:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "「市民願意支持和購買我們的產品，這份認可，對我來說是很大的鼓勵，讓我知道自己仍有能力貢獻社會。」 還押在囚人士阿忠（化名）在赤柱監獄的三維產品創意設計工場工作，主要負責三維圖像設計、操作三維打印機，以及檢查製成品的品質。 他說，加入工場、製作產品，讓他重拾自信。 與時並進 重拾自信 懲教署一直透過「徵心製造」品牌，公開",
    "category": "news"
   },
@@ -763,7 +802,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-04 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "HOLDING BAD ACTORS ACCOUNTABLE GROWING SAFETY LEADERS DATES TO REMEMBER SAFETY IS ALWAYS IN SEASON EQUIPPING WORKPLACES FOR SUCCESS STRONGER THAN SILENCE ASK OS",
    "category": "news"
   },
@@ -776,7 +815,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-03 21:25",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "Catastrophic fire destroyed factory site after substance ignited Father or two killed after being engulfed in flames Leeson Polyurethanes was fined £774,400 A W",
    "category": "news"
   },
@@ -789,21 +828,8 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-03 20:33",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "60-day consultation seeks scientifically-backed views on draft renewal assessment for glyphosate to ensure it meets strict health and environmental criteria Sta",
-   "category": "news"
-  },
-  {
-   "id": "136462afc64f",
-   "title": "Turf company fined after visiting HGV driver suffers life-changing injuries in telehandler incident",
-   "url": "https://press.hse.gov.uk/2026/12/02/turf-company-fined-after-visiting-hgv-driver-suffers-life-changing-injuries-in-telehandler-incident/",
-   "source_id": "hse",
-   "source_label": "英國健康與安全局(HSE)",
-   "region": "INTL",
-   "kind": "news",
-   "date": "2026-12-02 23:32",
-   "fetched": "2026-12-16 18:14",
-   "summary": "A visiting HGV driver suffered multiple fractures and permanent lung damage after being run over by a telehandler during loading operations. Barry Rimmer, 62, h",
    "category": "news"
   },
   {
@@ -815,7 +841,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-12-02 20:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "December 2, 2026",
    "category": "news"
   },
@@ -828,7 +854,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -841,7 +867,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -854,7 +880,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -867,7 +893,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -880,7 +906,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-12",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -893,7 +919,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-24 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "SAFETY IS NO WASTE OF TIME JOIN OUR TEAM DATES TO REMEMBER HOME SAFE FOR THE HOLIDAYS PAVING THE WAY TO SAFETY EXCELLENCE TOTAL WORKER HEALTH YOU ASK... WE ANSW",
    "category": "news"
   },
@@ -906,7 +932,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-16 20:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "November 16, 2026",
    "category": "news"
   },
@@ -919,7 +945,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-16 20:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "November 16, 2026",
    "category": "news"
   },
@@ -932,7 +958,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-11-03 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "ENERGIZED FOR SAFETY PREVENTING TRENCHING HAZARDS DATES TO REMEMBER LISTEN UP! PARTNERSHIPS THAT PROTECT SAFETY AT EVERY LEVEL YOUR RIGHT TO REPORT OSHA CLASSRO",
    "category": "news"
   },
@@ -945,7 +971,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -958,7 +984,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -971,7 +997,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -984,7 +1010,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -997,7 +1023,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-11",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1010,7 +1036,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-21 20:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "October 21, 2026",
    "category": "news"
   },
@@ -1023,7 +1049,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-15 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "NEW ALLIANCE AIMS TO PREVENT SERIOUS INJURIES AND FATALITIES PREPAREDNESS SAVE LIVES TRAINING GRANTS AWARDED DATES TO REMEMBER A CAREER PROTECTING WORKERS SIX K",
    "category": "news"
   },
@@ -1036,7 +1062,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-10-13 20:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "October 13, 2026US Labor Department finds 6 New York, New Jersey construction employers exposed workers to safety hazards, assesses combined $648K in penalties",
    "category": "news"
   },
@@ -1049,7 +1075,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1062,7 +1088,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1075,7 +1101,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1088,7 +1114,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1101,7 +1127,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1114,7 +1140,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1127,7 +1153,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1140,7 +1166,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1153,7 +1179,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1166,7 +1192,7 @@
    "region": "CN",
    "kind": "news",
    "date": "2026-10",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1179,7 +1205,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-09-24 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "SHARING OSHA�S VISION SAFE TRACTORS SAVE LIVES DATES TO REMEMBER START THE CONVERSATION SAFETY AT EVERY LEVEL YOUR RIGHT TO REPORT YOU ASK�WE ANSWER WHAT�S TREN",
    "category": "news"
   },
@@ -1192,7 +1218,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-09-09 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "STRIVING TOWARD SAFETY EXCELLENCE SAFETY AT EVERY LEVEL GET YOUR PASSPORT TO SAFETY DATES TO REMEMBER BE A LIFELINE BETTER TOGETHER SPEAKING OUT FOR SAFETY YOU ",
    "category": "news"
   },
@@ -1205,7 +1231,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-08-07 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "PROTECTING WAREHOUSE WORKERS PARTNERSHIP IN ACTION BEFORE YOU DIG DATES TO REMEMBER STAY SAFE AND CARRY ON CONNECT WITH US PREVENTING TRENCH CAVE-INS BUILDING S",
    "category": "news"
   },
@@ -1218,7 +1244,7 @@
    "region": "INTL",
    "kind": "news",
    "date": "2026-06-23 02:00",
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "JOINING FORCES FOR MARITIME SAFETY SPEAKING UP MATTERS DATES TO REMEMBER CLEARING THE AIR SAFETY AT EVERY LEVEL BETTER TOGETHER MOVING SAFETY FORWARD OSHA CARES",
    "category": "news"
   },
@@ -1231,7 +1257,7 @@
    "region": "HK",
    "kind": "video",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1244,7 +1270,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1257,7 +1283,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1270,7 +1296,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1283,7 +1309,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1296,7 +1322,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1309,7 +1335,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1322,7 +1348,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1335,7 +1361,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1348,7 +1374,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   },
@@ -1361,7 +1387,7 @@
    "region": "INTL",
    "kind": "news",
    "date": null,
-   "fetched": "2026-12-16 18:14",
+   "fetched": "2026-12-17 11:23",
    "summary": "",
    "category": "news"
   }
